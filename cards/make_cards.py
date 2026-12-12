@@ -55,6 +55,11 @@ CARDS = [
       "on Zoom and Meet, and move when your",
       "slides move."],
      "Hidden even when you share your whole screen."),
+    ("voicecursor", "Try the tools", "VoiceCursor",
+     ["Click a floating circle and talk. Your",
+      "words appear at your cursor as you say",
+      "them, in any app."],
+     "Hidden from screenshots and screen share."),
 ]
 
 
